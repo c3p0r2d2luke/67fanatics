@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marek | Everything About 67</title>
+  <style>
+    body {
+      background: radial-gradient(circle at 67% 67%, #222, #000);
+      color: #eee;
+      font-family: 'Inter', sans-serif;
+      text-align: center;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 4rem;
+      color: #67ff67;
+      text-shadow: 0 0 20px #67ff67aa;
+    }
+    h2 {
+      font-size: 2rem;
+      color: #67a0ff;
+      margin-top: 40px;
+      text-shadow: 0 0 10px #67a0ffaa;
+    }
+    p, li {
+      max-width: 700px;
+      margin: 0 auto 20px auto;
+      line-height: 1.6;
+    }
+    ul {
+      text-align: left;
+      display: inline-block;
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #333;
+    }
+    .counter {
+      font-size: 3rem;
+      color: #ff6767;
+      margin-top: 40px;
+    }
+    button {
+      margin: 20px;
+      background: #67ff67;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1.2rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+    button:hover {
+      background: #4bcf4b;
+      transform: scale(1.05);
+    }
+    .section {
+      padding: 40px 0;
+      border-top: 1px solid #444;
+      animation: fadeIn 1s ease-in-out;
+    }
+    iframe {
+      margin: 20px auto;
+      display: block;
+      max-width: 560px;
+      width: 90%;
+      height: 315px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #67a0ff55;
+    }
+    footer {
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    .theme-toggle {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background: #67a0ff;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      box-shadow: 0 0 10px #000;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
+  <h1>Marek</h1>
+  <h2>A website about 67</h2>
+  <p>Created purely <em>for funsies</em>. Why 67? Well… why not? Let’s dive into the wonder of this number.</p>
+
+  <div class="counter">0</div>
+  <button onclick="countTo67()">Count to 67</button>
+
+  <div class="section" id="math">
+    <h2>🔢 Mathematical Properties</h2>
+    <ul>
+      <li>67 is the <strong>19th prime number</strong>.</li>
+      <li>It’s a <strong>Chen prime</strong>, <strong>lucky prime</strong>, and <strong>irregular prime</strong>.</li>
+      <li>It’s the sum of five consecutive primes: 7 + 11 + 13 + 17 + 19 = 67.</li>
+      <li>Binary: <code>1000011</code> | Hexadecimal: <code>0x43</code>.</li>
+      <li>It’s odd, not a perfect square or cube.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="science">
+    <h2>🔬 In Science & Other Domains</h2>
+    <p>The element with atomic number 67 is <strong>Holmium (Ho)</strong> — a rare-earth element with fascinating magnetic properties used in lasers and optics.</p>
+  </div>
+
+  <div class="section" id="culture">
+    <h2>🎭 Culture, Slang & Memes</h2>
+    <p>The number 67 became an internet meme phenomenon — the famous “6-7” meme that spread across TikTok, known for its absurdity and chaos energy.</p>
+    <ul>
+      <li>The phrase “six-seven” became a nonsensical punchline.</li>
+      <li>Originated from viral meme clips and parody songs.</li>
+      <li>Represents <em>peak brainrot humor</em> — the good kind.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="memes">
+    <h2>📺 Meme Videos to Enjoy</h2>
+    <iframe src="https://www.youtube.com/embed/sdgqPvjDxkI" title="67 Meme EXPLAINED" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/XEFZ30Cvdnc" title="67 Kid Full Video" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/eQ4AUYqklb8" title="The 67 Meme Scares Me" allowfullscreen></iframe>
+  </div>
+
+  <div class="section" id="extras">
+    <h2>📚 Extra Fun Facts</h2>
+    <p>In numerology, 67 represents introspection and analysis — the kind of energy that questions why a website about 67 even exists (and then enjoys it anyway).</p>
+    <p>In the Bible, “threescore and seven” (67) appears multiple times, symbolizing completeness and growth.</p>
+  </div>
+
+  <footer>
+    Made by Marek at <span id="timestamp"></span><br>
+    <small>Now with extra 67-ness.</small>
+  </footer>
+
+  <script>
+    let count = 0;
+    const counter = document.querySelector('.counter');
+    const timestamp = new Date('2025-11-05T17:53:18.845Z').toLocaleString();
+    document.getElementById('timestamp').textContent = timestamp;
+
+    function countTo67() {
+      if (count < 67) {
+        count++;
+        counter.textContent = count;
+      } else {
+        counter.textContent = '🎉 67 Reached! 🎉';
+      }
+    }
+
+    function toggleTheme() {
+      const body = document.body;
+      const dark = body.style.background.includes('#222');
+      if (dark) {
+        body.style.background = 'radial-gradient(circle at 67% 67%, #fff, #ccc)';
+        body.style.color = '#000';
+      } else {
+        body.style.background = 'radial-gradient(circle at 67% 67%, #222, #000)';
+        body.style.color = '#eee';
+      }
+    }
+  </script>
+</body>
+</html>
